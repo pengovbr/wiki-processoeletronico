@@ -28,7 +28,7 @@ Antes de mais nada
 
 A auditoria só registra o que acontece depois de ligada: uma regra ativada hoje não recupera o que aconteceu ontem. Vale conferir agora quais regras estão ativas na instalação (ver :ref:`ativar-regra`).
 
-*SEI 5.0.6 e SIP. Gerado em 08/12/2026. As consultas foram conferidas em banco localhost.*
+:sub:`SEI 5.0.6 e SIP. V1 publicada em 08/12/2026. As consultas foram conferidas em banco localhost.`
 
 .. toctree::
    :hidden:
