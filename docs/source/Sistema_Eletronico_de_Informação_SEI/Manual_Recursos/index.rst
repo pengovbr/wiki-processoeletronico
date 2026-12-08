@@ -17,9 +17,9 @@ Quem abriu este processo? Quem gerou o PDF? Quem concedeu a credencial? O SEI gu
 Por onde começar?
 ----------------
 
-**Tenho uma pergunta de auditoria.** Comece pelos :doc:`cenarios`: 17 perguntas comuns, cada uma com o caminho na tela, os campos a preencher e a consulta SQL pronta para copiar.
-
 **Quero entender o que fica registrado.** Leia :doc:`funcionamento`: as fontes de registro do SEI, como ligar uma regra de auditoria e o que o sistema não grava.
+
+**Tenho uma pergunta de auditoria.** Comece pelos :doc:`cenarios`: 17 perguntas comuns, cada uma com o caminho na tela, os campos a preencher e a consulta SQL pronta para copiar.
 
 **Procuro um recurso específico.** Use o :doc:`indice`: os 1.578 recursos do core descritos, com filtros por operação, área e sistema, e a indicação de quais gravam auditoria.
 
@@ -34,6 +34,6 @@ A auditoria só registra o que acontece depois de ligada: uma regra ativada hoje
    :hidden:
    :titlesonly:
 
-   cenarios
    funcionamento
+   cenarios
    indice
