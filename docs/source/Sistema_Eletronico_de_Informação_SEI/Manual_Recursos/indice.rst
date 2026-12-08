@@ -1,7 +1,11 @@
 Índice dos recursos
 ===================
 
-Recursos do core, sem módulos, por tipo de operação. **Descrição**: o que a operação faz e, abaixo, a tela e o menu em que aparece; nos poucos recursos sem uso no código do core, a descrição vem do nome. **Grava**: o código chama a auditoria para o recurso. **Regra nativa**: regra da instalação que já o inclui. Só aparece em Infra › Auditoria o recurso que grava e está em regra ativa (ver :ref:`ativar-regra`).
+Recursos do core, sem módulos, por tipo de operação. 
+
+**Descrição**: o que a operação faz e, abaixo, a tela e o menu em que aparece; nos poucos recursos sem uso no código do core, a descrição vem do nome. 
+**Grava**: o código chama a auditoria para o recurso. 
+**Regra nativa**: regra da instalação que já o inclui. Só aparece em Infra › Auditoria o recurso que grava e está em regra ativa (ver :ref:`ativar-regra`).
 
 .. raw:: html
 
