@@ -3,8 +3,8 @@
 # -- Project information
 
 project = ''
-copyright = '2023, MGI/SEGES/DTGES/CGESP'
-author = 'MGI/SEGES/DTGES/CGESP'
+copyright = '2023, MGI/SEGES/DTGES'
+author = 'MGI/SEGES/DTGES'
 project_copyright = 'WIKI Processo Eletrônico Nacional'
 version = '1.0'
 release = ''
