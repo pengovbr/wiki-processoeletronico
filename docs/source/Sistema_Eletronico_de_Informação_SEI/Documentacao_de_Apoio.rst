@@ -43,15 +43,15 @@ As notas disponíveis abaixo comunicam as alterações, correções, novos recur
 +------------------------------------------------------------------+------------------------------------------------------------------+------------------------------------------------------------------+
 |:download:`SEI_v4.0.1 <_static/images_downloads/SEI_v4.0.1.pdf>`  | :download:`SEI_v4.1.1 <_static/images_downloads/SEI_v4.1.1.pdf>` | :download:`SEI_v5.0.1 <_static/images_downloads/SEI_v5.0.1.pdf>` |
 +------------------------------------------------------------------+------------------------------------------------------------------+------------------------------------------------------------------+
-|:download:`SEI_v4.0.2 <_static/images_downloads/SEI_v4.0.2.pdf>`  | :download:`SEI_v4.1.2 <_static/images_downloads/SEI_v4.1.2.pdf>` |                                                                  |
+|:download:`SEI_v4.0.2 <_static/images_downloads/SEI_v4.0.2.pdf>`  | :download:`SEI_v4.1.2 <_static/images_downloads/SEI_v4.1.2.pdf>` | :download:`SEI_v5.0.2 <_static/images_downloads/SEI_v5.0.2.pdf>` |
 +------------------------------------------------------------------+------------------------------------------------------------------+------------------------------------------------------------------+
-|:download:`SEI_v4.0.3 <_static/images_downloads/SEI_v4.0.3.pdf>`  | :download:`SEI_v4.1.3 <_static/images_downloads/SEI_v4.1.3.pdf>` |                                                                  |
+|:download:`SEI_v4.0.3 <_static/images_downloads/SEI_v4.0.3.pdf>`  | :download:`SEI_v4.1.3 <_static/images_downloads/SEI_v4.1.3.pdf>` | :download:`SEI_v5.0.3 <_static/images_downloads/SEI_v5.0.3.pdf>` |
 +------------------------------------------------------------------+------------------------------------------------------------------+------------------------------------------------------------------+
-|:download:`SEI_v4.0.4 <_static/images_downloads/SEI_v4.0.4.pdf>`  | :download:`SEI_v4.1.4 <_static/images_downloads/SEI_v4.1.4.pdf>` |                                                                  |
+|:download:`SEI_v4.0.4 <_static/images_downloads/SEI_v4.0.4.pdf>`  | :download:`SEI_v4.1.4 <_static/images_downloads/SEI_v4.1.4.pdf>` | :download:`SEI_v5.0.4 <_static/images_downloads/SEI_v5.0.4.pdf>` |
 +------------------------------------------------------------------+------------------------------------------------------------------+------------------------------------------------------------------+
-|:download:`SEI_v4.0.5 <_static/images_downloads/SEI_v4.0.5.pdf>`  | :download:`SEI_v4.1.5 <_static/images_downloads/SEI_v4.1.5.pdf>` |                                                                  |
+|:download:`SEI_v4.0.5 <_static/images_downloads/SEI_v4.0.5.pdf>`  | :download:`SEI_v4.1.5 <_static/images_downloads/SEI_v4.1.5.pdf>` | :download:`SEI_v5.0.5 <_static/images_downloads/SEI_v5.0.5.pdf>` |
 +------------------------------------------------------------------+------------------------------------------------------------------+------------------------------------------------------------------+
-|:download:`SEI_v4.0.6 <_static/images_downloads/SEI_v4.0.6.pdf>`  |                                                                  |                                                                  |
+|:download:`SEI_v4.0.6 <_static/images_downloads/SEI_v4.0.6.pdf>`  |                                                                  | :download:`SEI_v5.0.6 <_static/images_downloads/SEI_v5.0.6.pdf>` |
 +------------------------------------------------------------------+------------------------------------------------------------------+------------------------------------------------------------------+
 |:download:`SEI_v4.0.7 <_static/images_downloads/SEI_v4.0.7.pdf>`  |                                                                  |                                                                  |
 +------------------------------------------------------------------+------------------------------------------------------------------+------------------------------------------------------------------+
