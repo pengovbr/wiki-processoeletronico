@@ -10,6 +10,13 @@ O **Sistema Eletrônico de Informação (SEI)** é uma ferramenta de gestão de 
 
    Documentacao_de_Apoio
    Scripts_de_Conversao_Tabela_de_Assuntos_SEI
+   Script_de_Conversao
    TreinamentosApresentacoes
    Basedereferencia
    Perguntas_frequentes
+
+.. toctree::
+   :hidden:
+   :titlesonly:
+
+   Manual_Recursos/index
