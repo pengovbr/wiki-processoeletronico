@@ -17,7 +17,7 @@ Quem abriu este processo? Quem gerou o PDF? Quem concedeu a credencial? O SEI gu
 Por onde começar?
 ----------------
 
-**Quero entender o que fica registrado.** Leia :doc:`funcionamento`: as fontes de registro do SEI, como ligar uma regra de auditoria e o que o sistema não grava.
+**Quero entender o que fica registrado.** Leia :doc:`funcionamento`: as fontes de registro do SEI, como ligar uma regra de auditoria e quais regras deixar ativas.
 
 **Tenho uma pergunta de auditoria.** Comece pelos :doc:`cenarios`: 17 perguntas comuns, cada uma com o caminho na tela, os campos a preencher e a consulta SQL pronta para copiar.
 
