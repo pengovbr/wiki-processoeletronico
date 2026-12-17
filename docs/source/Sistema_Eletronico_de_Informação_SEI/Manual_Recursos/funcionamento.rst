@@ -83,156 +83,18 @@ A regra precisa estar ativa antes do fato: a auditoria não recupera o que acont
 4. Para cobrir um recurso que nenhuma regra tem, clique em Alterar Regra de Auditoria (ou em Nova), use a lupa Selecionar Recursos do campo Recursos, marque o recurso e salve.
 5. Ao salvar, o SIP copia a regra para o SEI. A regra passa a valer quando o cache do SEI expira; para conferir no banco, use a consulta C17.
 
-O que não fica registrado
--------------------------
 
-.. list-table::
-   :header-rows: 1
-   :widths: 30 70
-
-   * - Situação
-     - Por quê
-   * - Envio do processo para outra unidade
-     - Fica só no andamento (cenário C05). procedimento_enviar não chama a auditoria.
-   * - Pesquisa de processos e documentos
-     - protocolo_pesquisar não chama a auditoria. Não há registro do que cada usuário pesquisou.
-   * - Consulta à própria auditoria
-     - infra_auditoria_listar está na regra Geral, mas não grava. Não há registro de quem consultou a auditoria.
-   * - Alteração de parâmetros do sistema
-     - infra_parametro_alterar está na regra Geral, mas a chamada de auditoria está comentada no código da infra.
-   * - Impressão pelo navegador
-     - Ctrl+P ou o menu do navegador não passam pelo servidor. Só o botão Imprimir do SEI grava (documento_imprimir_web).
-   * - Leituras repetidas no mesmo dia
-     - Abrir o mesmo processo ou documento várias vezes no dia gera uma linha só, na primeira abertura.
-   * - Telas de listagem e seleção
-     - Boa parte dos recursos listar e selecionar só confere a permissão. A coluna "Grava" do índice mostra quais gravam.
-
-Recursos em regra nativa que não gravam
----------------------------------------
-
-Estão marcados em uma regra da instalação, mas o código não chama a auditoria para eles. Marcar não muda nada.
-
-.. list-table::
-   :header-rows: 1
-   :widths: 10 45 45
-
-   * - Sistema
-     - Recurso
-     - Regra
-   * - SEI
-     - ``acompanhamento_detalhar_ouvidoria``
-     - Geral
-   * - SEI
-     - ``assinatura_download_p7s``
-     - Geral
-   * - SEI
-     - ``assinatura_verificar``
-     - Geral
-   * - SEI
-     - ``cpad_composicao_alterar``
-     - Gestão Documental
-   * - SEI
-     - ``cpad_composicao_cadastrar``
-     - Gestão Documental
-   * - SEI
-     - ``documento_gerar_circular``
-     - Geral
-   * - SEI
-     - ``documento_imprimir_word``
-     - Geral
-   * - SEI
-     - ``edital_eliminacao_eliminados_gerar``
-     - Gestão Documental
-   * - SEI
-     - ``edital_eliminacao_eliminar``
-     - Gestão Documental
-   * - SEI
-     - ``edital_eliminacao_gerar``
-     - Gestão Documental
-   * - SEI
-     - ``gerar_estatisticas_desempenho_processos``
-     - Geral
-   * - SEI
-     - ``grupo_contato_institucional_alterar``
-     - Geral
-   * - SEI
-     - ``grupo_contato_institucional_cadastrar``
-     - Geral
-   * - SEI
-     - ``grupo_contato_institucional_excluir``
-     - Geral
-   * - SEI
-     - ``grupo_federacao_institucional_alterar``
-     - Geral
-   * - SEI
-     - ``grupo_federacao_institucional_cadastrar``
-     - Geral
-   * - SEI
-     - ``grupo_federacao_institucional_excluir``
-     - Geral
-   * - SEI
-     - ``grupo_unidade_institucional_alterar``
-     - Geral
-   * - SEI
-     - ``grupo_unidade_institucional_cadastrar``
-     - Geral
-   * - SEI
-     - ``grupo_unidade_institucional_excluir``
-     - Geral
-   * - SEI
-     - ``infra_atributo_sessao_alterar``
-     - Geral
-   * - SEI
-     - ``infra_atributo_sessao_cadastrar``
-     - Geral
-   * - SEI
-     - ``infra_atributo_sessao_excluir``
-     - Geral
-   * - SEI
-     - ``infra_atributo_sessao_reativar``
-     - Geral
-   * - SEI
-     - ``infra_auditoria_listar``
-     - Geral
-   * - SEI
-     - ``infra_log_excluir``
-     - Geral
-   * - SEI
-     - ``infra_parametro_alterar``
-     - Geral
-   * - SEI
-     - ``infra_parametro_cadastrar``
-     - Geral
-   * - SEI
-     - ``infra_parametro_excluir``
-     - Geral
-   * - SEI
-     - ``infra_sequencia_alterar``
-     - Geral
-   * - SEI
-     - ``infra_sequencia_cadastrar``
-     - Geral
-   * - SEI
-     - ``infra_sequencia_excluir``
-     - Geral
-   * - SEI
-     - ``plano_trabalho_configurar``
-     - Geral
-   * - SEI
-     - ``procedimento_credencial_cancelar``
-     - Geral
-   * - SEI
-     - ``solicitacao_ouvidoria_bloquear``
-     - Geral
-   * - SEI
-     - ``solicitacao_ouvidoria_desbloquear``
-     - Geral
-   * - SEI
-     - ``usuario_excluir``
-     - Geral
-   * - SIP
-     - ``infra_auditoria_listar``
-     - Geral
    * - SIP
      - ``permissao_atribuir_em_bloco``
      - Geral
+
+Regras recomendadas
+-------------------
+
+A auditoria só registra o que acontece depois que a regra é ligada. Por isso, deixe ativas desde a implantação as regras nativas Geral, Visualização de Processos, Visualização de Documentos, Acessos e Usuários Externos e Gestão Documental.
+
+O envio do processo para outra unidade fica registrado no andamento do processo (cenário C05), e não em Infra > Auditoria.
+
+Abrir o mesmo processo ou documento várias vezes no mesmo dia gera um único registro, na primeira abertura.
+
+Para saber se um recurso grava auditoria, consulte a coluna "Grava" do :doc:`indice`.
