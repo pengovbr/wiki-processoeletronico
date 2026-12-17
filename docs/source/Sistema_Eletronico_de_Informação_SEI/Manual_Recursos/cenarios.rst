@@ -8,7 +8,7 @@ Cada cenário traz o caminho na tela, os campos a preencher, o que precisa estar
 Antes de rodar as consultas
 ---------------------------
 
-As consultas são de MySQL e foram conferidas em banco localhost. Elas não têm valores fixos: usam as variáveis abaixo. Troque os valores pelos do caso auditado, execute este bloco uma vez e, na mesma conexão, execute a consulta do cenário. Cada consulta usa só as variáveis de que precisa.
+As consultas são de MySQL e foram conferidas no SEI 5.0.6. Elas não têm valores fixos: usam as variáveis abaixo. Troque os valores pelos do caso auditado, execute este bloco uma vez e, na mesma conexão, execute a consulta do cenário. Cada consulta usa só as variáveis de que precisa.
 
 * ``@nup``: número do processo, como aparece no SEI.
 * ``@documento``: número SEI do documento.
